@@ -21,3 +21,5 @@ Welcome to the assessment wiki!
 <!--
 コメントおじさん
 -->
+
+HTMLが使える
