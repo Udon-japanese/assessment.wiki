@@ -8,6 +8,8 @@ Welcome to the assessment wiki!
 ## マークダウンの使い方ーーーーー
 
 
+# HTMLが使える！！！！！！！！！！！！！！！
+
 **太字**<br>
 *イタリック体*
 
@@ -22,4 +24,5 @@ Welcome to the assessment wiki!
 コメントおじさん
 -->
 
-HTMLが使える
+
+![image](https://user-images.githubusercontent.com/108126644/183065638-e653dff7-c858-40d4-a587-df1eb692acd6.png)
