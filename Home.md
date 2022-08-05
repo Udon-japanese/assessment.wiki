@@ -6,5 +6,5 @@ Welcome to the assessment wiki!
 
 
 ##マークダウンの使い方-----
-+*太字**. 
++*太字**  
 *イタリック体*
