@@ -16,7 +16,7 @@ Welcome to the assessment wiki!
 - 玉ねぎ
 
 
-[N予備校](https://www.monsterhunter.com/rise-sunbreak/NEWS)
+[N予備校](https://movie.eroterest.net/)
 
 <!--
 コメントおじさん
