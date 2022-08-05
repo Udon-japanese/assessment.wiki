@@ -10,3 +10,7 @@ Welcome to the assessment wiki!
 
 **太字**<br>
 *イタリック体*
+
+- カレー粉
+- 豚肉
+- 玉ねぎ
