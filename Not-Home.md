@@ -6,4 +6,4 @@
 
 ## 診断結果
 
-[こちら](Second Results)
+[こちら](Second-Results)
